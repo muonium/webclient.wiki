@@ -2,7 +2,7 @@
 ## Key derivation
 - pbkdf2
 
-## Encryption/Decryption and authentification
+## Encryption/Decryption and authentication
 - mode GCM
 
 ## Bits
